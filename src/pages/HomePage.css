@@ -4,6 +4,12 @@
     padding: 32px;
 }
 
+@media (max-width: 600px) {
+    .home-page {
+        padding: 10px;
+    }
+}
+
 .games-grid {
     display: grid;
     grid-template-columns: repeat(
@@ -11,6 +17,13 @@
     minmax(220px, 1fr)
   );
     gap: 24px;
+}
+
+@media (max-width: 600px) {
+    .games-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
 }
 
 .game-link {
